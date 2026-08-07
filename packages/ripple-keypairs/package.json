@@ -17,9 +17,9 @@
     "test": "test"
   },
   "dependencies": {
-    "bn.js": "^5.1.1",
+    "bn.js": "^5.2.5",
     "brorand": "^1.0.5",
-    "elliptic": "^6.5.4",
+    "elliptic": "^6.6.1",
     "hash.js": "^1.0.3",
     "ripple-address-codec": "^4.2.4"
   },
